@@ -162,3 +162,9 @@ footer p{margin:0}
  .hero-maquette .hero-media,.hero-maquette .hero-photo{height:52vh;width:100%}
  .hero-maquette .hero-layer .hero-person{width:min(340px,78%)}
 }
+
+/* Audit fixes */
+header.site-header,header{background:rgba(244,241,233,.94);backdrop-filter:blur(14px)}
+section[id]{scroll-margin-top:92px}
+.card,.service-card,.featured-card{display:flex;flex-direction:column}
+.card .proof,.service-card .proof{margin-top:auto;padding-top:.8rem}
