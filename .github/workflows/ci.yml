@@ -1,0 +1,32 @@
+name: CI — Portfolio 20/20
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Secret scan (Gitleaks)
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: HTML / liens locaux / fichiers requis
+        run: |
+          python3 - <<'PY'
+          import os, re, sys
+          html = open('index.html', encoding='utf-8').read()
+          assert '<title>' in html and 'Ayoub Achmaoui' in html
+          assert 'application/ld+json' in html
+          refs = re.findall(r'(?:src|href)="([^"#]+)"', html)
+          missing = [r for r in refs if not r.startswith(('http', 'mailto:')) and not os.path.exists(r.split('#')[0])]
+          print('refs locales:', len(refs), 'manquantes:', missing)
+          sys.exit(1 if missing else 0)
+          PY
+      - name: Poids total du site
+        run: du -sh . && test $(du -sb --exclude=.git . | cut -f1) -lt 3000000
