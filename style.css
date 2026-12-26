@@ -179,3 +179,6 @@ section[id]{scroll-margin-top:92px}
 .hero-layer .hero-person{filter:drop-shadow(0 14px 20px rgba(60,40,10,.35))}
 .hero-maquette .hero-layer .hero-person{width:min(560px,94%)}
 @media(max-width:860px){.hero-maquette .hero-layer .hero-person{width:min(420px,92%)}}
+
+.hero-maquette .hero-layer .hero-person{width:min(470px,80%)}
+@media(max-width:860px){.hero-maquette .hero-layer .hero-person{width:min(340px,78%)}}
