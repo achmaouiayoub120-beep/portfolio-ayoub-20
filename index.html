@@ -15,11 +15,11 @@
 <meta property="og:title" content="Ayoub Achmaoui — Build. Secure. Deliver.">
 <meta property="og:description" content="Junior Cloud & DevSecOps Engineer | Full-Stack Developer. Building digital products. Engineering secure systems.">
 <meta property="og:url" content="https://portfolio-ayoub-20.vercel.app/">
-<meta property="og:image" content="https://portfolio-ayoub-20.vercel.app/assets/og.png">
+<meta property="og:image" content="https://portfolio-ayoub-20.vercel.app/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Ayoub Achmaoui — Build. Secure. Deliver.">
 <meta name="twitter:description" content="Junior Cloud & DevSecOps Engineer | Full-Stack Developer — a portfolio of verifiable proof.">
-<meta name="twitter:image" content="https://portfolio-ayoub-20.vercel.app/assets/og.png">
+<meta name="twitter:image" content="https://portfolio-ayoub-20.vercel.app/assets/og.jpg">
 <meta name="theme-color" content="#f4f1e9">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -34,8 +34,8 @@
   <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main navigation">
     <a href="#work">Work</a><a href="#services">Services</a><a href="#career">Career</a><a href="#about">About</a>
-    <a class="lang" href="fr" hreflang="fr" lang="fr">FR</a>
-    <a class="nav-cta" href="#contact">Contact</a>
+    <span class="lang-switch" role="group" aria-label="Language / Langue"><span class="lang-on" aria-current="true">EN</span><a href="fr" hreflang="fr" lang="fr" aria-label="Passer en français">FR</a></span>
+    <a class="nav-cta" href="#contact">Let's Talk →</a>
   </nav>
 </header>
 
@@ -50,11 +50,16 @@
     <div class="cta-row">
       <a class="btn primary" href="#work">Explore selected work</a>
       <a class="btn" href="mailto:ayoubachmaoui0@gmail.com?subject=Project%20inquiry%20—%20Ayoub%20Achmaoui">Discuss a project</a>
-      <a class="btn" href="assets/CV-Ayoub-Achmaoui.pdf" download>View résumé (PDF)</a>
+      <a class="btn" href="assets/CV-Ayoub-Achmaoui-EN.pdf" download>Download CV (EN)</a>
     </div>
     <div class="hero-portrait">
       <img src="assets/ayoub.webp" alt="Portrait of Ayoub Achmaoui" width="720" height="720">
       <p>Bachelor CSTC — Cybersecurity &amp; Cloud Technologies<br>EST Sidi Bennour · El Jadida, Morocco</p>
+    </div>
+    <div class="hero-stats" aria-label="Key figures">
+      <div><strong>6</strong><span>Documented projects</span></div>
+      <div><strong>5</strong><span>Months of internships</span></div>
+      <div><strong>4</strong><span>Training certificates</span></div>
     </div>
   </div>
   <figure class="hero-media">
@@ -68,6 +73,20 @@
   <div><strong>2</strong><span>published sites for Ziryab Tec</span></div>
   <div><strong>1</strong><span>business system in production (HYDRAUMAC)</span></div>
   <div><strong>1</strong><span>documented DevSecOps pipeline (OmniPay)</span></div>
+</section>
+
+<section class="featured" aria-label="Featured projects">
+  <div class="featured-inner">
+    <p class="eyebrow" style="color:var(--olive)">Featured projects</p>
+    <h2>Real-world solutions, <span>built with proof.</span></h2>
+    <p class="intro">Four case studies up front — every claim below is verifiable, every limit stated.</p>
+    <div class="f-grid">
+      <a class="f-card" href="work/omnipay"><img src="assets/cover-omnipay.webp" alt="OmniPay Zero-Trust cover" loading="lazy"><div><span class="f-tag">Featured</span><h3>OmniPay Zero-Trust</h3><p>DevSecOps · Security</p></div></a>
+      <a class="f-card" href="work/hydraumac"><img src="assets/cover-hydraumac.webp" alt="HYDRAUMAC cover" loading="lazy"><div><h3>HYDRAUMAC</h3><p>Business Software</p></div></a>
+      <a class="f-card" href="work/wa-perfumes"><img src="assets/cover-wa-perfumes.webp" alt="WA Perfumes cover" loading="lazy"><div><h3>WA Perfumes</h3><p>E-commerce</p></div></a>
+      <a class="f-card" href="work/cosumar"><img src="assets/cover-cosumar.webp" alt="COSUMAR cover" loading="lazy"><div><h3>COSUMAR</h3><p>Automation</p></div></a>
+    </div>
+  </div>
 </section>
 
 <section class="section" id="work">
@@ -98,7 +117,7 @@
       <div><h4>Access</h4><p class="links"><a href="https://github.com/achmaouiayoub120-beep/omnipay-app" rel="noopener">GitHub — omnipay-app</a><a href="https://github.com/achmaouiayoub120-beep/omnipay-gitops" rel="noopener">GitHub — omnipay-gitops</a></p></div>
     </div>
     <figure><img src="assets/omnipay-dashboard.webp" alt="Screenshot of the OmniPay dashboard" loading="lazy"><figcaption>Screenshot of the OmniPay interface.</figcaption></figure>
-  </article>
+  <p style="margin-top:1.2rem"><a class="btn" href="work/omnipay">Open full case study →</a></p></article>
 
   <article class="project" id="hydraumac">
     <div class="p-head"><span class="p-num">02</span><div><h3>HYDRAUMAC</h3><p class="p-tag"><strong>Status: In production (internal tool).</strong> Business software · Inventory &amp; machine park · Internship June–July 2026</p></div></div>
@@ -113,7 +132,7 @@
       <div><h4>Access</h4><p>No public access (internal tool). A walkthrough is possible in an interview, respecting company confidentiality.</p></div>
     </div>
     <figure><img src="assets/maquette-hydraumac.webp" alt="Illustrated mockup of the HYDRAUMAC interface" loading="lazy"><figcaption>Illustrated mockup — not a screenshot of the internal system.</figcaption></figure>
-  </article>
+  <p style="margin-top:1.2rem"><a class="btn" href="work/hydraumac">Open full case study →</a></p></article>
 
   <article class="project" id="wa">
     <div class="p-head"><span class="p-num">03</span><div><h3>WA Perfumes</h3><p class="p-tag"><strong>Status: Live.</strong> Full-stack e-commerce · Live site · Mobile-first</p></div></div>
@@ -128,7 +147,7 @@
       <div><h4>Access</h4><p class="links"><a href="https://wa-parfumes.vercel.app" rel="noopener">WA Perfumes site</a><a href="https://github.com/achmaouiayoub120-beep/WA-parfumes" rel="noopener">GitHub — WA-parfumes</a></p></div>
     </div>
     <figure><img src="assets/proof-wa-perfumes.webp" alt="Screenshot of the WA Perfumes site" loading="lazy"><figcaption>Screenshot of the live WA Perfumes site.</figcaption></figure>
-  </article>
+  <p style="margin-top:1.2rem"><a class="btn" href="work/wa-perfumes">Open full case study →</a></p></article>
 
   <article class="project" id="cosumar">
     <div class="p-head"><span class="p-num">04</span><div><h3>COSUMAR — Sidi Bennour</h3><p class="p-tag"><strong>Status: Internship prototype.</strong> Automation · QR workflow · Initiation internship, August 2025</p></div></div>
@@ -143,7 +162,7 @@
       <div><h4>Access</h4><p>No public access (company context).</p></div>
     </div>
     <figure><img src="assets/interface-cosumar.webp" alt="Illustration of the COSUMAR QR attendance interface" loading="lazy"><figcaption>Illustration of the attendance interface.</figcaption></figure>
-  </article>
+  <p style="margin-top:1.2rem"><a class="btn" href="work/cosumar">Open full case study →</a></p></article>
 
   <article class="project" id="ziryab">
     <div class="p-head"><span class="p-num">05</span><div><h3>Ziryab Tec</h3><p class="p-tag"><strong>Status: Live (2 published sites).</strong> Internship May–June 2026 · 2 published sites</p></div></div>
@@ -158,7 +177,7 @@
       <div><h4>Access</h4><p class="links"><a href="https://ziryabtec.com" rel="noopener">ziryabtec.com</a><a href="https://ziryabtec-academie.com" rel="noopener">ziryabtec-academie.com</a></p></div>
     </div>
     <figure><img src="assets/apercu-ziryab.webp" alt="Preview of the Ziryab Tec site" loading="lazy"><figcaption>Preview of the Ziryab Tec site.</figcaption></figure>
-  </article>
+  <p style="margin-top:1.2rem"><a class="btn" href="work/ziryab-tec">Open full case study →</a></p></article>
 
   <article class="project" id="agdal">
     <div class="p-head"><span class="p-num">06</span><div><h3>AGDAL IT</h3><p class="p-tag"><strong>Status: In development — pre-creation venture.</strong> Entrepreneurial project · Co-founder, Cybersecurity &amp; Cloud · In pre-creation</p></div></div>
@@ -173,7 +192,7 @@
       <div><h4>Access</h4><p class="links"><a href="https://agdal-it.vercel.app" rel="noopener">AGDAL IT site</a><a href="https://github.com/achmaouiayoub120-beep/AGDAL_IT" rel="noopener">GitHub — AGDAL_IT</a></p></div>
     </div>
     <figure><img src="assets/proof-agdal.webp" alt="Screenshot of the AGDAL IT site" loading="lazy"><figcaption>Screenshot of the live AGDAL IT site.</figcaption></figure>
-  </article>
+  <p style="margin-top:1.2rem"><a class="btn" href="work/agdal-it">Open full case study →</a></p></article>
 </section>
 
 <section class="section alt" id="services">
@@ -181,9 +200,12 @@
   <h2>What I can build for you, honestly scoped.</h2>
   <p class="intro">Custom quote after scope — no price or deadline is promised before we define the work together. Every engagement starts with a written scope: deliverables, milestones, revisions, payment terms and support.</p>
   <div class="services">
-    <div><h3>Digital products</h3><p>Websites and e-commerce that load fast on phones and convert: showcase sites, online stores, WhatsApp/COD ordering flows.</p><p class="where">Proof: WA Perfumes, Ziryab Tec (2 sites)</p></div>
-    <div><h3>Engineering &amp; automation</h3><p>Business workflows and internal tools: inventory, attendance, dashboards — plus CI/CD automation with Jenkins / GitHub Actions and Docker.</p><p class="where">Proof: HYDRAUMAC, COSUMAR, OmniPay</p></div>
-    <div><h3>Infrastructure &amp; security foundations</h3><p>Cloud deployment on Vercel and beyond, security headers, secret scanning, dependency audits, zero-trust concepts applied at junior-engineer level — with limits stated upfront.</p><p class="where">Proof: OmniPay, AGDAL IT, this portfolio</p></div>
+    <div><h3>Web development</h3><p>Modern, responsive web applications and showcase sites that load fast on phones.</p><p class="where">Proof: WA Perfumes, Ziryab Tec (2 sites)</p></div>
+    <div><h3>E-commerce</h3><p>Scalable online stores with WhatsApp / cash-on-delivery ordering flows.</p><p class="where">Proof: WA Perfumes</p></div>
+    <div><h3>Automation</h3><p>Business workflows and internal tools: inventory, attendance, dashboards.</p><p class="where">Proof: HYDRAUMAC, COSUMAR, OmniPay</p></div>
+    <div><h3>DevOps / CI-CD</h3><p>Automate, deploy and scale with Jenkins, GitHub Actions, Docker and GitOps.</p><p class="where">Proof: OmniPay</p></div>
+    <div><h3>Cloud infrastructure</h3><p>Reliable, scalable cloud environments — deployment, migration studies, TCO.</p><p class="where">Proof: MaisonNova study, AGDAL IT</p></div>
+    <div><h3>Cybersecurity foundations</h3><p>Cloud deployment on Vercel and beyond, security headers, secret scanning, dependency audits, zero-trust concepts applied at junior-engineer level — with limits stated upfront.</p><p class="where">Proof: OmniPay, AGDAL IT, this portfolio</p></div>
     <div><h3>Honest limits</h3><p>E-commerce ordering flows are not secure payment processing. DevOps help does not include large-scale production Kubernetes administration by default. Cybersecurity foundations are not compliance audits or pentests. Cloud work distinguishes environments I have operated from AWS/Azure/GCP studies.</p><p class="where">Stated upfront, before any quote</p></div>
     <div><h3>How it works</h3><p>1. You describe the project. 2. I reply with questions and a scoped proposal. 3. We agree deliverables and milestones in writing. 4. You review at each milestone before the next begins.</p><p class="where"><a href="mailto:ayoubachmaoui0@gmail.com?subject=Project%20inquiry%20—%20Ayoub%20Achmaoui">Start a project inquiry →</a></p></div>
   </div>
@@ -212,8 +234,8 @@
       <h3>Training certificates</h3>
       <ul class="timeline">
         <li><strong>Cisco — Introduction to Cybersecurity</strong> (2026)</li>
-        <li><strong>IBM — AI and web development training</strong> (2025)</li>
-        <li><strong>SAP — Cloud ERP onboarding</strong> (2025)</li>
+        <li><strong>IBM SkillsBuild — Fundamentals of Artificial Intelligence</strong> (2025)</li><li><strong>IBM SkillsBuild — Web Development Fundamentals</strong> (2025)</li>
+        <li><strong>SAP Learning — Cloud Onboarding for SAP Cloud ERP</strong> (2025)</li>
       </ul>
       <p class="note">These are training certificates, presented as such — not expert professional certifications. Supporting documents available on request.</p>
       <h3>Languages</h3>
@@ -253,7 +275,7 @@
     <div><span>Freelance</span><strong>Remote, scoped projects</strong></div>
     <div><span>Domains</span><strong>Cloud · DevSecOps · Full-Stack</strong></div>
     <div><span>Location</span><strong>El Jadida, Morocco — working globally</strong></div>
-    <div><span>Résumé</span><strong><a href="assets/CV-Ayoub-Achmaoui.pdf" download>Download (PDF, FR)</a></strong></div>
+    <div><span>Résumé</span><strong><a href="assets/CV-Ayoub-Achmaoui-EN.pdf" download>EN (PDF)</a> · <a href="assets/CV-Ayoub-Achmaoui.pdf" download>FR (PDF)</a></strong></div>
     <div><span>Contact</span><strong><a href="mailto:ayoubachmaoui0@gmail.com">ayoubachmaoui0@gmail.com</a></strong></div>
   </div>
 </section>
@@ -269,7 +291,7 @@
   <div class="cta-row">
     <a class="btn" href="https://www.linkedin.com/in/ayoub-achmaoui-47421133b" rel="noopener">LinkedIn</a>
     <a class="btn" href="https://github.com/achmaouiayoub120-beep" rel="noopener">GitHub</a>
-    <a class="btn" href="assets/CV-Ayoub-Achmaoui.pdf" download>Résumé (PDF)</a>
+    <a class="btn" href="assets/CV-Ayoub-Achmaoui-EN.pdf" download>CV (EN)</a><a class="btn" href="assets/CV-Ayoub-Achmaoui.pdf" download>CV (FR)</a>
   </div>
 </section>
 </main>
@@ -279,5 +301,6 @@
   <p>Build systems that work. Then secure them.</p>
 </footer>
 <script src="script.js" defer></script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
