@@ -22,7 +22,7 @@ jobs:
           assert '<title>' in html and 'Ayoub Achmaoui' in html
           assert 'application/ld+json' in html
           refs = re.findall(r'(?:src|href)="([^"#]+)"', html)
-          missing = [r for r in refs if not r.startswith(('http', 'mailto:')) and r not in ('fr', './') and not os.path.exists(r.split('#')[0]) and not os.path.exists(r.split('#')[0] + '.html')]
+          missing = [r for r in refs if not r.startswith(('http', 'mailto:', '/_vercel')) and r not in ('fr', './') and not os.path.exists(r.split('#')[0]) and not os.path.exists(r.split('#')[0] + '.html')]
           print('refs locales:', len(refs), 'manquantes:', missing)
           sys.exit(1 if missing else 0)
           PY
