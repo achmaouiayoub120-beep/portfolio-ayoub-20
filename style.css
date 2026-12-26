@@ -190,3 +190,12 @@ section[id]{scroll-margin-top:92px}
  .hero-maquette .hero-media,.hero-maquette .hero-photo{height:44vh}
  .hero-maquette .hero-layer .hero-person{height:min(44vh,380px);width:auto;max-width:86%}
 }
+
+/* Back to original hero size */
+.hero-maquette{padding-top:2.2rem;padding-bottom:2.2rem}
+.hero-maquette .hero-layer .hero-person{width:min(470px,80%);height:auto;max-width:80%}
+@media(max-width:860px){
+ .hero-maquette{padding-top:1.6rem}
+ .hero-maquette .hero-media,.hero-maquette .hero-photo{height:52vh}
+ .hero-maquette .hero-layer .hero-person{width:min(340px,78%);height:auto;max-width:78%}
+}
