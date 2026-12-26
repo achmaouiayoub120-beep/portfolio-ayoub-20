@@ -199,3 +199,15 @@ section[id]{scroll-margin-top:92px}
  .hero-maquette .hero-media,.hero-maquette .hero-photo{height:52vh}
  .hero-maquette .hero-layer .hero-person{width:min(340px,78%);height:auto;max-width:78%}
 }
+
+/* Hover: image moves + visit access, like first portfolio */
+.cover-link{position:relative;display:block;overflow:hidden;border-radius:18px}
+.cover-link .p-cover{display:block;width:100%;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .6s}
+.cover-link:hover .p-cover,.cover-link:focus-visible .p-cover{transform:scale(1.06);filter:brightness(.82)}
+.cover-visit{position:absolute;right:1rem;bottom:1rem;background:#171916;color:#f4f1e9;padding:.55rem 1rem;border-radius:999px;font-size:.85rem;font-weight:600;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s;pointer-events:none}
+.cover-link:hover .cover-visit,.cover-link:focus-visible .cover-visit{opacity:1;transform:none}
+.f-card{overflow:hidden}
+.f-card img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.f-card:hover img{transform:scale(1.06)}
+@media(hover:none){.cover-visit{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.cover-link .p-cover,.f-card img{transition:none}.cover-link:hover .p-cover,.f-card:hover img{transform:none}}
