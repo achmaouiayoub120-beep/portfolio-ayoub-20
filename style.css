@@ -177,3 +177,5 @@ section[id]{scroll-margin-top:92px}
 .hero-maquette .hero-layer .hero-person{z-index:2}
 @media(max-width:860px){.hero-maquette .hero-layer .hero-bg{width:100%;mask-image:none}}
 .hero-layer .hero-person{filter:drop-shadow(0 14px 20px rgba(60,40,10,.35))}
+.hero-maquette .hero-layer .hero-person{width:min(560px,94%)}
+@media(max-width:860px){.hero-maquette .hero-layer .hero-person{width:min(420px,92%)}}
