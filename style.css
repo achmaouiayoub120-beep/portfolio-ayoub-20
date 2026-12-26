@@ -126,3 +126,4 @@ footer p{margin:0}
 .lang-switch a,.lang-switch .lang-on{padding:.35rem .8rem;text-decoration:none;color:var(--ink)}
 .lang-switch .lang-on{background:var(--ink);color:var(--olive)}
 .lang-switch a:hover{background:var(--olive)}
+.hero-media img{border-radius:999px 999px 24px 24px;border:1px solid var(--stone);box-shadow:0 30px 60px rgba(23,25,22,.18);aspect-ratio:4/5;object-fit:cover;width:100%}
