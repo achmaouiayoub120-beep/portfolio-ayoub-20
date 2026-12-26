@@ -1,36 +1,32 @@
-# Portfolio Ayoub Achmaoui — 20/20
+# Ayoub Achmaoui — Atlas Noir 2.0 Portfolio
 
-**Build. Secure. Deliver.** — Dossier de preuves professionnelles d'Ayoub Achmaoui,
-étudiant Bachelor CSTC (Cybersécurité & Technologies Cloud), EST Sidi Bennour, El Jadida.
+**Build. Secure. Deliver.** Junior Cloud & DevSecOps Engineer | Full-Stack
+Developer, based in El Jadida, Morocco, working globally.
 
-> Construire des systèmes qui marchent. Puis les sécuriser.
+- Live: https://portfolio-ayoub-20.vercel.app (EN) · /fr (Français)
+- Open to: freelance projects + 3-month PFE internship from 1 April 2027
+- Contact: ayoubachmaoui0@gmail.com
 
-- Site : https://portfolio-ayoub-20.vercel.app
-- Stage PFE : 3 mois dès le 1er avril 2027 (Maroc ou remote)
-- Contact : ayoubachmaoui0@gmail.com
+## Selected work (proof, with limits)
 
-## Projets documentés
+OmniPay Zero-Trust (Lead CI/CD & Release, 11 configured Jenkins stages,
+green build #23, 158 tests) · HYDRAUMAC (business system in production) ·
+WA Perfumes (live e-commerce) · COSUMAR (QR attendance) · Ziryab Tec
+(2 published sites) · AGDAL IT (pre-creation venture, no clients claimed).
 
-1. **OmniPay Zero-Trust** — Lead CI/CD & Release, pipeline Jenkins 11 étapes configurées, build #23 vert, 158 tests.
-2. **AGDAL IT** — projet entrepreneurial en pré-création (aucun client revendiqué).
-3. **Ziryab Tec** — stage mai–juin 2026, 2 sites publiés.
-4. **HYDRAUMAC** — stage juin–juillet 2026, système stock/parc machines en production.
-5. **WA Perfumes** — e-commerce mobile-first en ligne.
-6. **COSUMAR Sidi Bennour** — stage août 2025, pointage QR.
+Configured is never presented as executed; pre-creation is never presented
+as operating.
 
-Chaque fiche distingue présentation, rôle exact, architecture, preuves,
-résultats **et limites**, accès. Rien de configuré n'est présenté comme exécuté.
+## Engineering
 
-## Technique
+Dependency-free static site (HTML/CSS/JS), EN + FR, deployed on Vercel from
+GitHub. Security headers via `vercel.json` (CSP, HSTS, nosniff,
+Referrer-Policy, Permissions-Policy). GitHub Actions CI: Gitleaks secret
+scan, local-link checks, weight budget. WCAG AA target,
+`prefers-reduced-motion` respected, existing photo/video assets reused.
 
-Site statique sans dépendances (HTML/CSS/JS), déployé sur Vercel.
-En-têtes de sécurité via `vercel.json` (CSP, HSTS, nosniff, Referrer-Policy,
-Permissions-Policy). CI GitHub Actions : scan de secrets Gitleaks,
-contrôle des liens locaux, budget de poids.
-
-## Lancer en local
+## Run locally
 
 ```bash
 python3 -m http.server 8000
-# http://localhost:8000
 ```
