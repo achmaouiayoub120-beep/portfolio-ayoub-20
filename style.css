@@ -169,3 +169,10 @@ section[id]{scroll-margin-top:92px}
 .card,.service-card,.featured-card{display:flex;flex-direction:column}
 .card .proof,.service-card .proof{margin-top:auto;padding-top:.8rem}
 @media(prefers-reduced-motion:reduce){.hero-layer .hero-bg{display:none}.hero-layer{background:url(assets/hero-arch.webp) center/cover}}
+
+/* Ayoub's AI hero video as full hero background */
+.hero-maquette{background:#f1e9d8}
+.hero-maquette .hero-layer{overflow:visible}
+.hero-maquette .hero-layer .hero-bg{width:220%;max-width:none;left:auto;right:0;object-position:center;mask-image:linear-gradient(90deg,transparent 0,#000 12%)}
+.hero-maquette .hero-layer .hero-person{z-index:2}
+@media(max-width:860px){.hero-maquette .hero-layer .hero-bg{width:100%;mask-image:none}}
