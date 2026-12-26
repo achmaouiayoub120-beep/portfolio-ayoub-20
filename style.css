@@ -168,3 +168,4 @@ header.site-header,header{background:rgba(244,241,233,.94);backdrop-filter:blur(
 section[id]{scroll-margin-top:92px}
 .card,.service-card,.featured-card{display:flex;flex-direction:column}
 .card .proof,.service-card .proof{margin-top:auto;padding-top:.8rem}
+@media(prefers-reduced-motion:reduce){.hero-layer .hero-bg{display:none}.hero-layer{background:url(assets/hero-arch.webp) center/cover}}
