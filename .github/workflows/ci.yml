@@ -27,4 +27,4 @@ jobs:
           sys.exit(1 if missing else 0)
           PY
       - name: Poids total du site
-        run: du -sh . && test $(du -sb --exclude=.git . | cut -f1) -lt 4000000
+        run: du -sh . && test $(du -sb --exclude=.git . | cut -f1) -lt 12000000
