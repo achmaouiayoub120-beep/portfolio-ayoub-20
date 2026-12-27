@@ -211,3 +211,5 @@ section[id]{scroll-margin-top:92px}
 .f-card:hover img{transform:scale(1.06)}
 @media(hover:none){.cover-visit{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.cover-link .p-cover,.f-card img{transition:none}.cover-link:hover .p-cover,.f-card:hover img{transform:none}}
+.hero-maquette{min-height:calc(100vh - 72px);max-height:calc(100vh - 72px);padding-top:1rem;padding-bottom:1rem}
+.hero-maquette h1{font-size:clamp(2.4rem,5.2vw,4.6rem);line-height:.98}
